@@ -4,8 +4,25 @@ class MiErrorListener(ErrorListener):
     def __init__(self):
         super().__init__()
         self.errores = [] 
+
+    def traducirError(self, msg):
+        if msg.startswith("missing ')'"):
+            return "Falta cerrar un parentesis ')'"
+        if msg.startswith("missing '}'"):
+            return "Falta cerrar una llave '}'"
+        if msg.startswith("missing ']'"):
+            return "Falta cerrar un corchete ']'"
+        if msg.startswith("missing ';'"):
+            return "Falta un punto y coma ';'"
+        if msg.startswith("no viable alternative"):
+            return "Estructura Sintactica no válida, {msg}"
+        if msg.startswith("mistmatch input"):
+            return "Token inesperado, {msg}"
+        return msg
+        
     
     def syntaxError(self, recognizer, offendingSymbol, line, column, msg, e):
+        msg = self.traducirError(msg)
         # Crear un diccionario con la información del error
         error = {
             'tipo': 'SINTÁCTICO',
@@ -35,5 +52,8 @@ class MiErrorListener(ErrorListener):
             reporte += f"\n{i}. [{err['tipo']}] Línea {err['linea']}, Columna {err['columna']}\n"
             reporte += f"   Token: '{err['simbolo']}'\n"
             reporte += f"   {err['mensaje']}\n"
+
+        with open("output/reporte_errores.txt", "w", encoding="utf-8") as archivo:
+            archivo.write(reporte)
         
         return reporte
