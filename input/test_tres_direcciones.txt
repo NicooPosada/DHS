@@ -1,0 +1,16 @@
+int main() {
+
+    int a = 20;
+    int b = 5;
+    int c = 2;
+
+    int x = (a + b) * c;
+
+    int y = a - b - c;
+
+    int z = a / b / c;
+
+    int resultado = x + y * z;
+
+    return resultado;
+}

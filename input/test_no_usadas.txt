@@ -1,6 +1,25 @@
-int a = 5;
-int b = 10;
-int c;
-int d = 20;
+int sumar(int a, int b);
 
-c = a + b;
+int multiplicar(int a, int b);
+
+int dividir(int a, int b);
+
+int restar(int a, int b) {
+    return a - b;
+}
+
+int main() {
+    int resultado = sumar(5, 10);
+
+    multiplicar(2, 3);
+
+    inexistente(5);
+
+    int sinUsar = 20;
+
+    return resultado;
+}
+
+int sumar(int a, int b) {
+    return a + b;
+}

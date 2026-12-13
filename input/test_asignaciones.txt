@@ -1,0 +1,23 @@
+int a;
+double b;
+int c = 10;
+double d = 3.5;
+
+a = 5;
+b = 2.5;
+
+a = 3.14;
+b = 10;
+
+c = a + 5;
+a = d + 2;
+
+d = b + 5.5;
+
+c++;
+--a;
+
+int sinInicializar;
+sinInicializar++;
+
+variableInexistente = 20;

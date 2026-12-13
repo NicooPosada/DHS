@@ -1,0 +1,27 @@
+int sumar(int a, int b);
+
+int main() {
+
+    int base = 2 + 3 * 4;
+    int total = 0;
+
+    for (int i = 0; i < 3; i++) {
+        total = sumar(total, i);
+    }
+
+    if (total == 3 && base > 10) {
+        total = total + base;
+    } else {
+        total = 0;
+    }
+
+    while (total > 15) {
+        total--;
+    }
+
+    return total;
+}
+
+int sumar(int a, int b) {
+    return a + b;
+}

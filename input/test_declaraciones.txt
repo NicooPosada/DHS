@@ -1,0 +1,14 @@
+int x = 5;
+int y, z = 10;
+int a = 2, b = a + 3;
+
+double precio = 5.5;
+
+int x = 20;
+
+{
+    int x = 100;
+    int resultado = x + z;
+}
+
+y = x + b;

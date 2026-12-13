@@ -1,0 +1,28 @@
+int sumar(int a, int b) {
+    int resultado = a + b;
+    return resultado;
+}
+
+double calcular(double x, double y) {
+    return x * y;
+}
+
+int numero = 10;
+
+int total = sumar(5, 10);
+
+double precio = calcular(2.5, 3.5);
+
+sumar(5);
+
+sumar(5, 2.5);
+
+calcular(5, 2.5);
+
+multiplicar(5, 10);
+
+numero();
+
+int errorTipo = calcular(2.5, 3.5);
+
+a = 100;

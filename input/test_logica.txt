@@ -1,0 +1,22 @@
+int main() {
+
+    int x = 5;
+    int y = 10;
+    int resultado = 0;
+
+    if (x > 0 && y < 20) {
+        resultado = 1;
+    }
+
+    if (x == 5 || y == 30) {
+        resultado = 2;
+    }
+
+    if ((x < y && y > 5) || x == 0) {
+        resultado = 3;
+    } else {
+        resultado = 4;
+    }
+
+    return resultado;
+}

@@ -1,0 +1,21 @@
+int main() {
+
+    int x = 5;
+    int y = 10;
+
+    if (x < y) {
+        x++;
+    } else {
+        y--;
+    }
+
+    while (x < 15) {
+        x++;
+    }
+
+    for (int i = 0; i < 3; i++) {
+        y = y + i;
+    }
+
+    return y;
+}

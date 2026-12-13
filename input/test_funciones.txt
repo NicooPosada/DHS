@@ -1,0 +1,22 @@
+int obtener();
+
+double calcular(int a, double b);
+
+int obtener() {
+    int x = 10;
+    return x;
+}
+
+int obtener() {
+    return 20;
+}
+
+int prueba();
+
+double prueba() {
+    return 5.5;
+}
+
+int numero = 10;
+
+int numero();

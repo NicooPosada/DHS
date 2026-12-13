@@ -1,0 +1,33 @@
+int sumar(int a, int b) {
+    return a + b;
+}
+
+double calcular(double x) {
+    return x * 2.5;
+}
+
+int incorrecta() {
+    return 3.14;
+}
+
+double conversion() {
+    return 10;
+}
+
+int sinValor() {
+    return;
+}
+
+int verificar(int x) {
+    if (x > 10) {
+        return x;
+    }
+
+    return 0;
+}
+
+int prueba() {
+    return calcular(5.5);
+}
+
+return 10;

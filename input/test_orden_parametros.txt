@@ -1,0 +1,9 @@
+double sumar(int a, double b, int c);
+
+double sumar(int a, int b, double c) {
+    return a + b + c;
+}
+
+int main() {
+    return 0;
+}
