@@ -1,0 +1,17 @@
+TABLA DE SIMBOLOS
+============================================================
+
+Contexto[0] 'global':
+------------------------------------------------------------
+Funcion(nombre=sumar, retorno=double, parametros=['int', 'double', 'int'], definida=False), usado=False
+Funcion(nombre=main, retorno=int, parametros=[], definida=True), usado=False
+
+Contexto[1] 'sumar':
+------------------------------------------------------------
+ID(nombre=a, tipo=int, init=True, used=True)
+ID(nombre=b, tipo=int, init=True, used=True)
+ID(nombre=c, tipo=double, init=True, used=True)
+
+Contexto[2] 'main':
+------------------------------------------------------------
+Sin simbolos declarados

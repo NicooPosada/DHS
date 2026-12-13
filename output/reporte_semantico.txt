@@ -1,0 +1,12 @@
+REPORTE DE COMPILACION 
+============================================================
+
+No se encontraron errores sintácticos.
+
+ERRORES SEMANTICOS (1)
+------------------------------------------------------------
+Error(SEMANTICO): Firma de función 'sumar' no coincide con declaración previa (línea 3)
+
+ADVERTENCIAS SEMANTICAS (1)
+------------------------------------------------------------
+Advertencia(SEMANTICO): Función 'sumar' declarada pero no usada.

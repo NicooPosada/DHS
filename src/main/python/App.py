@@ -8,7 +8,7 @@ from Caminante import Caminante
 
 #antlr4 -Dlanguage=Python3 -visitor compilador.g4 -o .
 def main(argv):
-    archivo = "/home/franco/Escritorio/DHS2025/Antlr/Compilador/input/test_orden_parametros.txt"
+    archivo = "/home/fabricio-posada/Escritorio/Facultad/dhs2025./dhs2025/input/test_orden_parametros.txt"
     if len(argv) > 1:
         archivo = argv[1]
     

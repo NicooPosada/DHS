@@ -1,3 +1,5 @@
+from pathlib import Path
+
 # symbol_table.py
 
 class ID:
@@ -275,7 +277,9 @@ class TS:
         print(f"Error(SEMANTICO): Retorno fuera de función (línea {linea})")
 
     def generarTabla(self):
-        with open("output/tabla_simbolos.txt", "w", encoding="utf-8") as archivo:
+        directorio_salida = Path(__file__).resolve().parents[3] / "output"
+        directorio_salida.mkdir(parents=True, exist_ok=True)
+        with (directorio_salida / "tabla_simbolos.txt").open("w", encoding="utf-8") as archivo:
             archivo.write("TABLA DE SIMBOLOS\n")
             archivo.write("="*60 + "\n")
 
@@ -290,7 +294,9 @@ class TS:
                 if not contexto.simbolos:
                     archivo.write("Sin simbolos declarados\n")
     def generarReporte(self):
-        with open("output/reporte_semantico.txt","w", encoding="utf-8") as archivo:
+        directorio_salida = Path(__file__).resolve().parents[3] / "output"
+        directorio_salida.mkdir(parents=True, exist_ok=True)
+        with (directorio_salida / "reporte_semantico.txt").open("w", encoding="utf-8") as archivo:
 
             archivo.write("REPORTE DE COMPILACION \n")
             archivo.write("="*60 + "\n\n")
