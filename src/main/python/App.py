@@ -21,13 +21,9 @@ def main(argv):
     parser.removeErrorListeners()  # Eliminar los listeners por defecto
     parser.addErrorListener(error_listener)
     
-    
-    
-    
     escucha = Escucha()
     parser.addParseListener(escucha)
     tree = parser.programa()
-    
 
     # Siempre mostrar el reporte de errores sintácticos
     print(error_listener.obtener_reporte())
